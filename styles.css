@@ -107,14 +107,12 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  padding: clamp(20px, 4.5vw, 78px);
+  padding: clamp(20px, 4.5vw, 78px) clamp(12px, 4vw, 120px);
   color: var(--ink);
   background: #dbeaf7;
   font: 400 16px/1.55 Thicccboi, Arial, sans-serif;
 }
 .page {
-  max-width: 1400px;
-  margin: auto;
   position: relative;
   overflow: hidden;
   background: white;
