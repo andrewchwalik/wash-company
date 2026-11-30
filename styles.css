@@ -96,13 +96,18 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
   transform: skew(-6deg) rotate(-3deg);
 }
 .opening-title > * { display: block; }
-.opening-lead { font-size: clamp(2.1rem, 5.4vw, 5.2rem); }
+.opening-lead { font-size: clamp(2.5rem, 5.4vw, 5.2rem); }
 .opening-title em {
-  font-size: clamp(3.6rem, 8.9vw, 8.8rem);
+  font-size: clamp(4.6rem, 10.5vw, 10rem);
   letter-spacing: -.035em;
   text-shadow: 3px 3px 0 #b3e5f1;
 }
-.opening-tagline { margin-top: .35em; font-size: clamp(1.65rem, 3.65vw, 3.5rem); }
+.opening-tagline {
+  margin-top: .75em;
+  font: 400 clamp(1.125rem, 2.25vw, 2.25rem)/1.15 Thicccboi, sans-serif;
+  text-transform: none;
+}
+.opening-tagline strong { display: block; font-size: 1.25em; font-weight: 800; }
 .hero-water {
   position: absolute;
   inset: auto 0 -1px;
@@ -261,8 +266,8 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
   .opening { grid-template-columns: 1fr; grid-template-areas: "copy" "portrait"; gap: 0; }
   .opening-title { justify-self: center; padding-block: .85rem .75rem; text-align: center; }
   .opening-lead { font-size: clamp(2rem, 8.5vw, 4rem); }
-  .opening-title em { font-size: clamp(3.4rem, 15vw, 6rem); }
-  .opening-tagline { font-size: clamp(1.5rem, 6vw, 2.75rem); }
+  .opening-title em { font-size: clamp(3.8rem, 16vw, 7rem); }
+  .opening-tagline { font-size: clamp(1.125rem, 4.6vw, 1.75rem); }
   .hero-art { width: min(82%, 23rem); justify-self: center; }
   .columns, .team { grid-template-columns: 1fr; }
   .team-art { max-width: 28rem; }
