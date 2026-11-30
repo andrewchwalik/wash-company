@@ -1,4 +1,10 @@
 @font-face {
+  font-family: Anton;
+  src: url("assets/fonts/anton-Anton-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
   font-family: Thicccboi;
   src: url("assets/fonts/regular.woff2") format("woff2");
   font-weight: 400;
@@ -27,8 +33,7 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  padding: clamp(.6rem, 2.6vw, 4rem);
-  background: radial-gradient(ellipse at top, #dbeef6, #f4f8fa 60%);
+  background: white;
   color: var(--ink);
   font: 400 1.0625rem/1.55 Thicccboi, sans-serif;
 }
@@ -39,14 +44,6 @@ h1, h2, h3, p { margin: 0; }
 h1, h2, h3 { font-weight: 800; line-height: 1.05; }
 h2 { font-size: clamp(2rem, 3.7vw, 3.5rem); letter-spacing: -.045em; }
 em { color: var(--blue); font-style: normal; }
-
-.page {
-  margin-inline: auto;
-  overflow: hidden;
-  border-radius: clamp(1.3rem, 3vw, 3rem);
-  background: white;
-  box-shadow: 0 24px 80px #15395914;
-}
 
 header, .opening {
   background: #e6f5fa;
@@ -79,10 +76,8 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
   white-space: nowrap;
 }
 .pill:hover { background: var(--ink); }
-.call { background: white; color: var(--blue); }
-.call:hover { color: white; }
-
 .opening {
+  position: relative;
   display: grid;
   grid-template-columns: minmax(0, .9fr) minmax(0, 1fr);
   grid-template-areas: "portrait copy";
@@ -91,14 +86,43 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
   padding: clamp(1rem, 3vw, 3rem) max(var(--inset), calc((100% - var(--measure)) / 2)) 0;
   background-image: linear-gradient(180deg, transparent, #eff9fc);
 }
-.opening-copy { grid-area: copy; padding-block: clamp(2rem, 5vw, 5rem); }
-.opening h1 {
-  max-width: 11ch;
-  font-size: clamp(2.75rem, 5.2vw, 5.5rem);
-  letter-spacing: -.065em;
-  text-wrap: balance;
+.opening-title {
+  grid-area: copy;
+  padding-block: 1.5rem 3rem;
+  font-family: Anton, Impact, sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 1.04;
+  transform: skew(-6deg) rotate(-3deg);
 }
-.opening-copy p, .team-copy p {
+.opening-title > * { display: block; }
+.opening-lead { font-size: clamp(2.1rem, 5.4vw, 5.2rem); }
+.opening-title em {
+  font-size: clamp(3.6rem, 8.9vw, 8.8rem);
+  letter-spacing: -.035em;
+  text-shadow: 3px 3px 0 #b3e5f1;
+}
+.opening-tagline { margin-top: .35em; font-size: clamp(1.65rem, 3.65vw, 3.5rem); }
+.hero-banner {
+  position: absolute;
+  z-index: 1;
+  inset: auto auto 0 50%;
+  transform: translate(-50%, 50%) rotate(-3deg);
+  max-width: calc(100% - 2rem);
+  padding: .65em 1.6em;
+  background: var(--blue);
+  color: white;
+  font: 400 clamp(1rem, 3vw, 2rem)/1.15 Anton, Impact, sans-serif;
+  letter-spacing: .035em;
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  border-radius: 3px 8px 5px 10px;
+  box-shadow: 4px 5px 0 #87d9ef;
+}
+.hero-banner:hover { background: var(--ink); }
+.team-copy p {
   max-width: 42ch;
   margin: 1.25rem 0 1.6rem;
   color: var(--muted);
@@ -111,7 +135,7 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
   margin-inline: auto;
   padding-inline: var(--inset);
 }
-.business-stats { padding-block: clamp(2rem, 5vw, 4rem); }
+.business-stats { padding-block: clamp(4rem, 7vw, 6rem) clamp(2rem, 5vw, 4rem); }
 .business-stats dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; }
 .business-stats dl > div { display: flex; flex-direction: column-reverse; align-items: center; justify-content: end; padding: 0 .65rem; text-align: center; }
 .business-stats dl > div + div { border-left: 1px solid var(--line); }
@@ -171,8 +195,10 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
   header { flex-wrap: wrap; }
   header nav { order: 1; width: 100%; justify-content: space-between; gap: .4rem; }
   .opening { grid-template-columns: 1fr; grid-template-areas: "copy" "portrait"; gap: 0; }
-  .opening-copy { padding-block: 1.75rem .5rem; }
-  .opening h1 { font-size: clamp(2.55rem, 9vw, 4.25rem); }
+  .opening-title { justify-self: center; padding-block: 1.75rem .75rem; text-align: center; }
+  .opening-lead { font-size: clamp(2rem, 8.5vw, 4rem); }
+  .opening-title em { font-size: clamp(3.4rem, 15vw, 6rem); }
+  .opening-tagline { font-size: clamp(1.5rem, 6vw, 2.75rem); }
   .hero-art { width: min(82%, 23rem); justify-self: center; }
   .columns, .team { grid-template-columns: 1fr; }
   .team-art { max-width: 28rem; }
