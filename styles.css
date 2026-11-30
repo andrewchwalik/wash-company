@@ -151,6 +151,31 @@ nav a:hover, footer a:hover { text-decoration: underline; }
 .hero-art { position: relative; }
 .hero-portrait { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 
+@media (min-width: 1500px) {
+  header {
+    max-width: 1560px;
+    margin-inline: auto;
+    padding-inline: 64px;
+  }
+
+  .opening {
+    grid-template-columns: minmax(0, 610px) minmax(0, 730px);
+    justify-content: center;
+    gap: clamp(32px, 4vw, 92px);
+    min-height: clamp(700px, 44vw, 810px);
+    padding-inline: 64px;
+    background: radial-gradient(ellipse at 70% 32%, #e5f6fb, transparent 68%);
+  }
+
+  .opening-copy { padding-inline: 0; }
+  .opening-copy h1 { font-size: clamp(70px, 4.65vw, 90px); }
+  .opening-copy p { max-width: 43ch; font-size: 19px; }
+  .hero-short-break { display: none; }
+  .hero-art { margin-top: 36px; }
+  .call { background: var(--blue); color: white; }
+  .business-stats { max-width: 1560px; margin-inline: auto; padding-inline: 64px; }
+}
+
 .business-stats { padding: clamp(30px, 4vw, 56px) 7% 0; }
 .business-stats dl {
   margin: 0;
