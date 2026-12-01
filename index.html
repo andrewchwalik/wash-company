@@ -4,7 +4,9 @@
 <title>The Wash Company | Commercial Laundry in Ohio</title>
 <meta name="description" content="Commercial laundry for hotels, restaurants, and local businesses in north-central Ohio.">
 <link rel="icon" href="favicon.ico?v=wave" sizes="16x16 32x32 48x48">
-<link rel="stylesheet" href="styles.css?v=instagram-cards"></head>
+<link rel="preload" as="image" href="assets/hero-laundry-scene.jpg" media="(min-width: 721px)">
+<link rel="preload" as="image" href="assets/hero-laundry-scene-mobile.jpg" media="(max-width: 720px)">
+<link rel="stylesheet" href="styles.css?v=laundry-scene"></head>
 <script src="instagram.js" defer></script>
 <body>
 <div class="page" id="home">
@@ -13,14 +15,17 @@
 </header>
 <main>
 <section class="opening">
+<div class="hero-art" aria-hidden="true">
+  <picture>
+  <source media="(max-width: 720px)" srcset="assets/hero-laundry-scene-mobile.jpg" width="1024" height="1536">
+  <img class="hero-environment" src="assets/hero-laundry-scene.jpg" width="1774" height="887" alt="" fetchpriority="high">
+  </picture>
+</div>
 <h1 class="opening-title">
   <span class="opening-lead">Need it</span>
   <em class="opening-script"><span class="clean-word">clean?<span class="clean-polish" aria-hidden="true">clean?</span></span></em>
   <span class="opening-tagline">We're your professional <strong>laundry team!</strong></span>
 </h1>
-<div class="hero-art">
-  <img class="hero-portrait" src="assets/hero-linen-stacks.png" width="1254" height="1254" alt="A stack of folded white and pale blue towels with folded white sheets behind it">
-</div>
 <svg class="hero-water" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
   <path class="hero-tide-back" d="M-240 55C-60 8 110 14 280 47S580 101 805 65 1160 20 1350 43 1520 78 1680 45V130H-240Z"/>
   <path class="hero-tide-front" d="M-240 72C-70 31 100 35 290 61S580 105 800 79 1120 35 1320 56 1530 85 1680 70V130H-240Z"/>
