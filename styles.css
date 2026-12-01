@@ -217,7 +217,7 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
 .ironer { padding-block: clamp(1.5rem, 4vw, 3.5rem); }
 .ironer-copy { text-align: center; }
 .ironer-description { max-width: 48ch; margin: 1rem auto 0; color: var(--muted); }
-.ironer-machine { position: relative; margin-top: .75rem; }
+.ironer-machine { position: relative; }
 .ironer-machine > img { width: 100%; filter: drop-shadow(0 .65rem .6rem #10294324); }
 .ironer-feed {
   position: absolute;
