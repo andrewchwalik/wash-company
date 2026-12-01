@@ -214,9 +214,29 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
 .services h3 { margin-top: .8rem; font-size: 1.35rem; }
 .services article p { margin-top: .5rem; color: var(--muted); }
 
-.ironer { padding-block: clamp(1.5rem, 4vw, 3.5rem); }
-.ironer-copy { max-width: 42rem; margin: 0 auto clamp(1.25rem, 3vw, 2.5rem); text-align: center; }
-.ironer-description { max-width: 48ch; margin: 1rem auto 0; color: var(--muted); }
+.ironer { container-type: inline-size; isolation: isolate; padding-block: clamp(1.5rem, 4vw, 3.5rem); }
+.ironer-heading {
+  margin: 0 5% -9.2cqw auto;
+  width: fit-content;
+  font: 400 clamp(1.55rem, 7cqw, 4.1rem)/1.03 Anton, Impact, sans-serif;
+  letter-spacing: -.015em;
+  text-align: right;
+  text-transform: uppercase;
+  transform: skew(-6deg) rotate(-3deg);
+  transform-origin: right bottom;
+}
+.ironer-heading > * { display: block; }
+.ironer-heading-bridge {
+  margin: .32em .12em .12em 0;
+  font: 800 .46em/1.1 Thicccboi, sans-serif;
+  letter-spacing: .08em;
+}
+.ironer-heading em {
+  font-size: clamp(2.75rem, 18cqw, 8rem);
+  letter-spacing: -.035em;
+  text-shadow: .04em .04em #b3e5f1;
+}
+.ironer-description { max-width: 48ch; margin: 1.25rem auto 0; color: var(--muted); text-align: center; }
 .ironer-machine { position: relative; }
 .ironer-machine > img { width: 100%; filter: drop-shadow(0 .65rem .6rem #10294324); }
 .ironer-feed {
