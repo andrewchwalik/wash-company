@@ -250,9 +250,15 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
 .ironer-plate { display: grid; width: fit-content; gap: .1rem; padding: .55rem .8rem; border-radius: .55rem; background: var(--ink); color: white; }
 .ironer-plate span { color: #b9eaf6; }
 .ironer-plate strong { font: 400 1.2rem/1.2 Anton, Impact, sans-serif; letter-spacing: .065em; }
-.ironer-art img { width: 100%; filter: drop-shadow(0 12px 12px #10294335); }
+.ironer-diagram { display: block; width: 100%; height: auto; }
+.ironer-sheet { animation: ironer-feed 5.8s infinite; }
+@keyframes ironer-feed {
+  0% { transform: translateY(-33px); opacity: 0; animation-timing-function: ease-out; }
+  12% { opacity: 1; }
+  24% { transform: translateY(0); animation-timing-function: linear; }
+  80%, 100% { transform: translateY(130px); }
+}
 .ironer-art figcaption { font-size: .8125rem; color: var(--muted); }
-.ironer-art figcaption a { text-underline-offset: .18em; }
 .reviews { padding-block: clamp(2rem, 5vw, 4rem); text-align: center; }
 .reviews p { margin: .75rem auto 0; color: var(--muted); }
 
@@ -311,6 +317,7 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .ironer-sheet { animation: none; }
   html { scroll-behavior: auto; }
   .footer-tide, .hero-tide-back, .hero-tide-front, .hero-banner-bubbles i { animation: none; }
 }
