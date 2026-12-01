@@ -97,10 +97,20 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
 }
 .opening-title > * { display: block; }
 .opening-lead { font-size: clamp(2.5rem, 5.4vw, 5.2rem); }
-.opening-title em {
-  font-size: clamp(4.6rem, 10.5vw, 10rem);
-  letter-spacing: -.035em;
-  text-shadow: 3px 3px 0 #b3e5f1;
+.opening-script { position: relative; color: #087c9d; }
+.opening-script span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.opening-script svg {
+  display: block;
+  width: min(100%, clamp(12rem, 29vw, 26rem));
+  height: auto;
+  transform: skewX(5deg) rotate(2deg);
 }
 .opening-tagline {
   margin-top: .75em;
@@ -276,7 +286,7 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
   .opening { grid-template-columns: 1fr; grid-template-areas: "copy" "portrait"; gap: 0; }
   .opening-title { justify-self: center; padding-block: .85rem .75rem; text-align: center; }
   .opening-lead { font-size: clamp(2rem, 8.5vw, 4rem); }
-  .opening-title em { font-size: clamp(3.8rem, 16vw, 7rem); }
+  .opening-script svg { width: clamp(10rem, 47vw, 20rem); margin-inline: auto; }
   .opening-tagline { font-size: clamp(1.125rem, 4.6vw, 1.75rem); }
   .hero-art { width: min(82%, 23rem); justify-self: center; }
   .columns { grid-template-columns: 1fr; }
