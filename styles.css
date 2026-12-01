@@ -215,28 +215,33 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
 .services article p { margin-top: .5rem; color: var(--muted); }
 
 .ironer { container-type: inline-size; isolation: isolate; padding-block: clamp(1.5rem, 4vw, 3.5rem); }
-.ironer-heading {
-  margin: 0 5% -9.2cqw auto;
+.ironer-copy { text-align: center; }
+.ironer-description { max-width: 48ch; margin: 1rem auto 0; color: var(--muted); }
+.ironer-bubble {
+  position: relative;
+  z-index: 1;
+  margin: clamp(1rem, 2.5cqw, 2rem) 5% calc(1.3rem - 8cqw) auto;
   width: fit-content;
-  font: 400 clamp(1.55rem, 7cqw, 4.1rem)/1.03 Anton, Impact, sans-serif;
-  letter-spacing: -.015em;
-  text-align: right;
+  max-width: 90%;
+  padding: .65em 1.05em .7em;
+  border: 1px solid #a9d9e7;
+  border-radius: 53% 47% 48% 52% / 51% 51% 49% 49%;
+  background: linear-gradient(150deg, #f5fcff 0%, #d9f0f7 100%);
+  box-shadow: 0 .25rem .5rem #10294312;
+  font: 400 clamp(.85rem, 2.5cqw, 1.55rem)/1.22 Anton, Impact, sans-serif;
+  text-align: center;
   text-transform: uppercase;
-  transform: skew(-6deg) rotate(-3deg);
-  transform-origin: right bottom;
+  transform: rotate(-4deg);
 }
-.ironer-heading > * { display: block; }
-.ironer-heading-bridge {
-  margin: .32em .12em .12em 0;
-  font: 800 .46em/1.1 Thicccboi, sans-serif;
-  letter-spacing: .08em;
+.ironer-bubble::before, .ironer-bubble::after {
+  content: "";
+  position: absolute;
+  border: 1px solid #a9d9e7;
+  border-radius: 50%;
+  background: #e4f5fa;
 }
-.ironer-heading em {
-  font-size: clamp(2.75rem, 18cqw, 8rem);
-  letter-spacing: -.035em;
-  text-shadow: .04em .04em #b3e5f1;
-}
-.ironer-description { max-width: 48ch; margin: 1.25rem auto 0; color: var(--muted); text-align: center; }
+.ironer-bubble::before { width: .58em; height: .51em; left: 26%; bottom: -.48em; }
+.ironer-bubble::after { width: .28em; height: .28em; left: 20%; bottom: -.81em; }
 .ironer-machine { position: relative; }
 .ironer-machine > img { width: 100%; filter: drop-shadow(0 .65rem .6rem #10294324); }
 .ironer-feed {
