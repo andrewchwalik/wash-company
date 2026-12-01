@@ -1,6 +1,6 @@
 @font-face {
-  font-family: Satisfy;
-  src: url("assets/fonts/Satisfy-Regular.ttf") format("truetype");
+  font-family: Allura;
+  src: url("assets/fonts/Allura-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -107,10 +107,10 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
 .opening-lead { font-size: clamp(2.5rem, 5.4vw, 5.2rem); }
 .opening-script {
   color: #087c9d;
-  font: 400 clamp(4.6rem, 10.5vw, 10rem)/1.1 Satisfy, cursive;
+  font: 400 clamp(5rem, 11.5vw, 11rem)/1.05 Allura, cursive;
   text-transform: none;
   letter-spacing: -.025em;
-  transform: skewX(5deg) rotate(2deg);
+  transform: skewX(6deg) rotate(3deg);
 }
 .opening-tagline {
   margin-top: .75em;
@@ -286,7 +286,7 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
   .opening { grid-template-columns: 1fr; grid-template-areas: "copy" "portrait"; gap: 0; }
   .opening-title { justify-self: center; padding-block: .85rem .75rem; text-align: center; }
   .opening-lead { font-size: clamp(2rem, 8.5vw, 4rem); }
-  .opening-script { font-size: clamp(3.8rem, 16vw, 7rem); }
+  .opening-script { font-size: clamp(4.2rem, 18vw, 8rem); }
   .opening-tagline { font-size: clamp(1.125rem, 4.6vw, 1.75rem); }
   .hero-art { width: min(82%, 23rem); justify-self: center; }
   .columns { grid-template-columns: 1fr; }
