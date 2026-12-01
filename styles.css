@@ -191,15 +191,10 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
   58% { transform: translate(calc(var(--drift-x) * .55), -13px); }
   82% { transform: translate(var(--drift-x), -7px); }
 }
-.team-copy p {
-  max-width: 42ch;
-  margin: 1.25rem 0 1.6rem;
-  color: var(--muted);
-}
 .hero-art { grid-area: portrait; align-self: end; }
 .hero-portrait { display: block; width: 100%; height: auto; }
 
-.business-stats, .services, .team, .reviews, .footer-content {
+.business-stats, .services, .ironer, .reviews, .footer-content {
   max-width: calc(var(--measure) + 2 * var(--inset));
   margin-inline: auto;
   padding-inline: var(--inset);
@@ -219,9 +214,45 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
 .services h3 { margin-top: .8rem; font-size: 1.35rem; }
 .services article p { margin-top: .5rem; color: var(--muted); }
 
-.team { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 6vw, 6rem); padding-block: 1.5rem 3rem; }
-.team-art { overflow: hidden; border-radius: 1.5rem; background: linear-gradient(145deg, #e2f5fa, #c6e9f4); }
-.team-art img { width: 100%; }
+.ironer {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  grid-template-areas: "equipment copy";
+  align-items: center;
+  gap: clamp(1.75rem, 5vw, 5rem);
+  padding-block: clamp(1.5rem, 4vw, 3.5rem);
+}
+.ironer-copy { grid-area: copy; }
+.ironer-kicker, .ironer-plate span {
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.ironer-kicker { margin-bottom: .75rem; color: var(--blue); }
+.ironer-description { max-width: 40ch; margin-top: 1rem; color: var(--muted); }
+.ironer-specs { display: flex; flex-wrap: wrap; gap: .8rem 1.7rem; margin: 1.25rem 0 1.5rem; }
+.ironer-specs > div { display: flex; flex-direction: column-reverse; padding-left: .75rem; border-left: 2px solid #9bdbe9; }
+.ironer-specs dt { font-size: .875rem; color: var(--muted); }
+.ironer-specs dd { margin: 0; font-size: clamp(1.15rem, 2vw, 1.6rem); font-weight: 800; line-height: 1.2; }
+.ironer-art {
+  grid-area: equipment;
+  margin: 0;
+  padding: clamp(1rem, 3vw, 2.25rem);
+  border: 1px solid #cce8f2;
+  border-radius: 1.5rem;
+  background:
+    radial-gradient(ellipse at 55% 50%, #f8fdff 2%, transparent 72%),
+    repeating-linear-gradient(0deg, #14607812 0 1px, transparent 1px 24px),
+    repeating-linear-gradient(90deg, #14607812 0 1px, transparent 1px 24px),
+    linear-gradient(145deg, #effafe, #cbe9f4);
+}
+.ironer-plate { display: grid; width: fit-content; gap: .1rem; padding: .55rem .8rem; border-radius: .55rem; background: var(--ink); color: white; }
+.ironer-plate span { color: #b9eaf6; }
+.ironer-plate strong { font: 400 1.2rem/1.2 Anton, Impact, sans-serif; letter-spacing: .065em; }
+.ironer-art img { width: 100%; filter: drop-shadow(0 12px 12px #10294335); }
+.ironer-art figcaption { font-size: .8125rem; color: var(--muted); }
+.ironer-art figcaption a { text-underline-offset: .18em; }
 .reviews { padding-block: clamp(2rem, 5vw, 4rem); text-align: center; }
 .reviews p { margin: .75rem auto 0; color: var(--muted); }
 
@@ -269,8 +300,8 @@ header nav a:hover, .footer-grid a:hover { color: var(--blue); text-decoration: 
   .opening-title em { font-size: clamp(3.8rem, 16vw, 7rem); }
   .opening-tagline { font-size: clamp(1.125rem, 4.6vw, 1.75rem); }
   .hero-art { width: min(82%, 23rem); justify-self: center; }
-  .columns, .team { grid-template-columns: 1fr; }
-  .team-art { max-width: 28rem; }
+  .columns, .ironer { grid-template-columns: 1fr; }
+  .ironer { grid-template-areas: "copy" "equipment"; }
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-brand { grid-column: 1 / -1; }
 }
