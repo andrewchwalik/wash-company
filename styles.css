@@ -325,16 +325,29 @@ header nav a:hover { color: var(--blue); text-decoration: underline; }
 @media (max-width: 720px) {
   header { flex-wrap: wrap; }
   header nav { order: 1; width: 100%; justify-content: space-between; gap: .4rem; }
-  .opening { aspect-ratio: auto; min-height: 38rem; height: calc(25rem + 45vw); }
+  .opening { aspect-ratio: auto; min-height: 33rem; height: calc(21rem + 45vw); }
   .opening-title { width: 88%; margin-top: 9rem; }
   .opening-lead { font-size: clamp(2rem, 8.5vw, 4rem); }
   .opening-script { font-size: clamp(3.8rem, 16vw, 7rem); }
   .opening-tagline { font-size: clamp(1.125rem, 4.6vw, 1.75rem); }
   .hero-environment { object-fit: cover; object-position: center bottom; }
   .columns { grid-template-columns: 1fr; }
-  .instagram-posts { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 2.5rem; padding-inline: .5rem; padding-top: 2rem; }
-  .instagram-card { width: min(100%, 24rem); }
-  .instagram-card:nth-child(2) { transform: none; }
+  .instagram-posts {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: calc(100% - 2rem);
+    align-items: stretch;
+    gap: 1rem;
+    margin-inline: calc(-1 * var(--inset));
+    padding: 2rem var(--inset);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--inset);
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #14607850 transparent;
+  }
+  .instagram-posts .instagram-card { width: 100%; transform: none; scroll-snap-align: start; }
   .instagram-card-header { font-size: .85rem; }
   .instagram-card-footer { font-size: .75rem; }
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
